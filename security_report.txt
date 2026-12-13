@@ -1,0 +1,5 @@
+SECURITY LOG ANALYSIS REPORT
+Total entries: 8
+Successful logins: 3
+Failed logins: 5
+WARNING: user2 had 3 failed login attempts
